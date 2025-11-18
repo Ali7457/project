@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ali Muhammad — Frontend Developer</title>
+  <meta name="description" content="Ali Muhammad — Frontend developer (JavaScript, HTML, CSS, Bootstrap)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f12; /* deep matte */
+      --panel:#0f1720;
+      --muted:#97a0a6;
+      --accent:#00d48a; /* neon green */
+      --glass: rgba(255,255,255,0.03);
+      --card:#0d1418;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:Inter, system-ui, -apple-system, Roboto, Arial; margin:0; color:#e6eef3; background:linear-gradient(180deg,var(--bg), #071014 120%); -webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:36px 24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo-circle{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent), #00b97a);display:flex;align-items:center;justify-content:center;color:#02110a;font-weight:800;font-family:JetBrains Mono}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start;margin-top:12px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:22px;box-shadow:0 8px 30px rgba(2,7,12,0.6)}
+    h1{font-size:32px;margin:0 0 8px;font-family:JetBrains Mono}
+    .sub{color:var(--muted);margin-bottom:16px}
+
+    .cta{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent), #00b97a);color:#02110a;text-decoration:none;font-weight:700}
+    .secondary{border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--muted);background:transparent}
+
+    .stats{display:flex;gap:12px;margin-top:18px}
+    .stat{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));padding:12px;border-radius:10px;flex:1;text-align:center}
+
+    /* developer style project cards */
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+    .project-item{border-radius:10px;overflow:hidden;background:linear-gradient(180deg,var(--card), rgba(255,255,255,0.02));padding:14px;border:1px solid rgba(255,255,255,0.03)}
+    .code-header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+    .dot{width:12px;height:12px;border-radius:50%;background:#ff5f57;box-shadow:0 0 8px rgba(255,95,87,0.12)}
+    .dot.yellow{background:#ffbd2e}
+    .dot.green{background:#28ca41}
+    pre{background:rgba(0,0,0,0.25);padding:12px;border-radius:8px;overflow:auto;font-family:JetBrains Mono;font-size:13px;color:#dff7ee;margin:0}
+
+    .skills{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .skill{padding:8px 10px;border-radius:8px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);font-weight:700;font-family:JetBrains Mono;color:var(--muted);font-size:13px}
+
+    aside .panel{position:sticky;top:20px}
+    .profile-pic{width:100%;height:200px;border-radius:10px;object-fit:cover;background:linear-gradient(180deg,var(--panel), #061014);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+
+    footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    a:hover{opacity:0.95}
+    .project-item:hover{transform:translateY(-6px);transition:all .18s ease}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .projects{grid-template-columns:1fr}
+      nav a{display:none}
+    }
+
+    /* small helper */
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="logo-circle">AM</div>
+      <div>
+        <div style="font-weight:700">Ali Muhammad</div>
+        <div style="font-size:12px;color:var(--muted)">Frontend Developer — JavaScript • HTML • CSS • Bootstrap</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="secondary">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <h1>Ali Muhammad</h1>
+        <div class="sub">I build modern, fast, and accessible frontends. Focused on clean code, component design, and performance.</div>
+
+        <a class="cta" href="#contact">Hire Me</a>
+        <a class="secondary" href="#projects" style="margin-left:10px">See Projects</a>
+
+        <div class="stats">
+          <div class="stat"><div style="font-weight:800">3+</div><div style="font-size:12px;color:var(--muted)"></div></div>
+          <div class="stat"><div style="font-weight:800">20+</div><div style="font-size:12px;color:var(--muted)"></div></div>
+          <div class="stat"><div style="font-weight:800">100%</div><div style="font-size:12px;color:var(--muted)"></div></div>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3 style="margin:8px 0">Contact</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <a href="tel:+923001234567" class="secondary">+92 3311305948</a>
+            <a href="mailto:faniali995@gmail.com" class="secondary">faniali995@gmail.com</a>
+          </div>
+        </div>
+
+        <div style="margin-top:18px">
+          <h4 style="margin:6px 0">Skills</h4>
+          <div class="skills">
+            <span class="skill">JavaScript</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Bootstrap</span>
+          </div>
+        </div>
+
+      </div>
+
+      <aside>
+        <div class="panel card">
+          <div class="profile-pic">Ali Muhammad — Frontend Developer</div>
+
+          <h4 style="margin-top:12px;margin-bottom:6px">Availability</h4>
+          <p class="muted" style="margin:0 0 8px"></p>
+
+          <h4 style="margin-top:8px;margin-bottom:6px">Location</h4>
+          <p class="muted" style="margin:0">Karachi, Pakistan</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects">
+      <h2 style="color:var(--accent);margin-top:28px">Selected Projects</h2>
+      <div class="projects">
+
+        <article class="project-item">
+          <div class="code-header">
+            <div style="display:flex;gap:6px;align-items:center"><span class="dot"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <div style="font-weight:700">Interactive Dashboard</div>
+          </div>
+          <pre>&lt;!-- React + Bootstrap dashboard --&gt;
+&lt;Dashboard /&gt;
+// Features: lazy-loading, accessible widgets, responsive tables
+</pre>
+        </article>
+
+        <article class="project-item">
+          <div class="code-header">
+            <div style="display:flex;gap:6px;align-items:center"><span class="dot"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <div style="font-weight:700">Landing Page (Bootstrap)</div>
+          </div>
+          <pre>&lt;!-- Static landing with animation and forms --&gt;
+&lt;section class="hero"&gt;…&lt;/section&gt;
+// Built with HTML, Bootstrap grid & custom CSS
+</pre>
+        </article>
+
+      </div>
+
+      <div style="margin-top:18px" class="card">
+        <h3 style="margin:6px 0">More Projects</h3>
+        <p class="muted">I work on responsive UIs, component libraries, and performance tuning. Available for contract work.</p>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <div class="card">
+        <h2 style="color:var(--accent)">About</h2>
+        <p class="muted">Hi, I'm <strong>Ali Muhammad</strong>. I'm a frontend developer who loves turning ideas into polished, high-performance user interfaces. I focus on clean code, component-driven architecture, and accessibility.</p>
+        <ul class="muted">
+          <li>JavaScript</li>
+          <li>Semantic HTML & responsive CSS</li>
+          <li>Bootstrap for rapid layout & components</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2 style="color:var(--accent)">Get in touch</h2>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:12px">
+        <form action="#" style="flex:1;min-width:260px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)">
+          <label style="display:block;margin-bottom:6px;color:var(--muted);font-size:13px">Name</label>
+          <input type="text" placeholder="Your name" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-bottom:8px" />
+          <label style="display:block;margin-bottom:6px;color:var(--muted);font-size:13px">Email</label>
+          <input type="email" placeholder="email" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-bottom:8px" />
+          <label style="display:block;margin-bottom:6px;color:var(--muted);font-size:13px">Message</label>
+          <textarea placeholder="message" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;min-height:120px"></textarea>
+          <div style="margin-top:10px;display:flex;gap:8px">
+            <button type="submit" class="cta">Send Message</button>
+            <button type="reset" class="secondary">Clear</button>
+          </div>
+        </form>
+
+        <div style="flex-basis:320px;" class="card">
+          <h4 style="margin:6px 0">Contact</h4>
+          <p style="margin:4px 0;color:var(--muted)"><strong>Phone:</strong> +92 300 1234567</p>
+          <p style="margin:4px 0;color:var(--muted)"><strong>Email:</strong> faniali995@gmail.com</p>
+          <p style="margin:4px 0;color:var(--muted)"><strong>Location:</strong> Karachi, Pakistan</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© Ali Muhammad — Frontend Developer</div>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        var target = document.querySelector(this.getAttribute('href'));
+        if(target){e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'});} 
+      })
+    })
+  </script>
+</body>
+</html>
